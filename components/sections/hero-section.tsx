@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { getAssetPath } from "@/lib/asset"
+import { useT } from "@/lib/i18n"
 import { ChevronDown } from "lucide-react";
 import { motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
@@ -31,6 +32,7 @@ function Faixa({ itens, reverso = false, contorno = false }: { itens: string[]; 
 }
 
 export function HeroSection() {
+  const t = useT()
   const sectionRef = useRef<HTMLElement>(null);
   const [progress, setProgress] = useState(0); // 0 = topo, 1 = "entrou" no museu
 
@@ -92,7 +94,7 @@ export function HeroSection() {
               <Logo className="w-[58vw] max-w-[620px] md:w-[38vw]" />
               <div className="my-5 h-px w-16 bg-white/40 md:my-7" />
               <p className="text-[0.65rem] uppercase tracking-[0.3em] text-white/85 md:text-sm">
-                Estádio do Pacaembu · São Paulo
+                {t("hero.local")}
               </p>
             </div>
           </div>
@@ -118,9 +120,9 @@ export function HeroSection() {
           viewport={{ once: true, margin: "-20%" }}
           transition={{ duration: 0.8, ease: [0.32, 0.72, 0, 1] }}
         >
-          Tecnologia, emoção e memória
+          {t("hero.t1")}
           <br />
-          para contar a história do futebol.
+          {t("hero.t2")}
         </motion.p>
 
         <motion.div

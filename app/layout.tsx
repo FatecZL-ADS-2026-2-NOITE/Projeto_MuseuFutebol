@@ -2,6 +2,7 @@ import React from "react"
 import type { Metadata } from "next"
 import { Inter, Archivo_Black, Orbitron } from "next/font/google"
 import "./globals.css"
+import { LangProvider } from "@/lib/i18n"
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" })
 const display = Archivo_Black({ subsets: ["latin", "latin-ext"], weight: "400", variable: "--font-display-face" })
@@ -16,8 +17,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="pt-BR" className="dark">
       <body className={`${inter.variable} ${display.variable} ${logoFont.variable} font-sans antialiased`}>
-        <div aria-hidden className="site-bg" />
-        {children}
+        <LangProvider>
+          <div aria-hidden className="site-bg" />
+          {children}
+        </LangProvider>
       </body>
     </html>
   )

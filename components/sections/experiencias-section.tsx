@@ -3,6 +3,8 @@
 import { useState } from "react"
 import Image from "next/image"
 import { getAssetPath } from "@/lib/asset"
+import { useLang, useT } from "@/lib/i18n"
+import { conteudoI18n } from "@/lib/i18n-conteudo"
 import { DoorOpen, Trophy, Users, Globe, Gamepad2, type LucideIcon } from "lucide-react"
 import { experiencias } from "@/lib/museu-data"
 
@@ -10,15 +12,18 @@ const icons: Record<string, LucideIcon> = { DoorOpen, Trophy, Users, Globe, Game
 
 export function ExperienciasSection() {
   const [ativo, setAtivo] = useState(0)
+  const { lang } = useLang()
+  const t = useT()
+  const lista = experiencias.map((e, i) => ({ ...e, ...(lang !== "pt" ? conteudoI18n[lang].experiencias[i] : {}) }))
 
   return (
     <section id="experiencias" className="px-6 py-24 md:px-12 lg:px-20">
       <div className="mx-auto max-w-5xl">
-        <p className="mb-3 text-sm uppercase tracking-widest text-muted-foreground">O que você encontra</p>
-        <h2 className="font-display mb-10 text-4xl tracking-tight md:text-6xl">Experiências</h2>
+        <p className="mb-3 text-sm uppercase tracking-widest text-muted-foreground">{t("exp.kicker")}</p>
+        <h2 className="font-display mb-10 text-4xl tracking-tight md:text-6xl">{t("exp.titulo")}</h2>
 
         <div className="flex h-[560px] flex-col gap-2 md:h-[460px] md:flex-row">
-          {experiencias.map((e) => {
+          {lista.map((e) => {
             const Icon = icons[e.icon]
             const on = ativo === e.id
             return (
