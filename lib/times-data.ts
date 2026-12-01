@@ -5,7 +5,7 @@
 export interface Time {
   slug: string
   nome: string
-  sigla: string // monograma exibido no card (não usamos escudos, que são marcas registradas)
+  sigla: string // monograma de fundo do card (o escudo vem de public/museu/escudos/<slug>.jpg)
   apelido: string
   cidade: string
   fundacao: string
@@ -20,6 +20,9 @@ export interface Time {
   idolos: string[]
   image?: { src: string; alt: string; pos?: string; legenda?: string }
 }
+
+// Caminho do escudo: public/museu/escudos/<slug>.jpg
+export const escudoDe = (t: Time) => `/museu/escudos/${t.slug}.jpg`
 
 export const times: Time[] = [
   {

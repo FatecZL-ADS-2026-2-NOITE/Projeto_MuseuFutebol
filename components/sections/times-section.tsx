@@ -3,7 +3,8 @@
 import { useState } from "react"
 import { motion } from "framer-motion"
 import { ArrowUpRight } from "lucide-react"
-import { times, type Time } from "@/lib/times-data"
+import Image from "next/image"
+import { times, escudoDe, type Time } from "@/lib/times-data"
 import { TimeDialog } from "@/components/times/time-dialog"
 
 // Resumo de até 3 conquistas para o card
@@ -46,7 +47,10 @@ export function TimesSection() {
               <span aria-hidden className="pointer-events-none absolute -right-3 -top-4 select-none font-display text-[5rem] leading-none text-white/15 transition-transform duration-500 group-hover:scale-110">
                 {t.sigla}
               </span>
-              <span className="relative flex size-9 items-center justify-center self-end rounded-full border border-white/25 bg-black/20 backdrop-blur-sm transition group-hover:bg-white group-hover:text-black">
+              <span className="relative flex size-20 items-center justify-center self-start rounded-2xl bg-white p-2 shadow-lg shadow-black/30">
+                <Image src={escudoDe(t)} alt={`Escudo do ${t.nome}`} width={80} height={80} className="h-full w-full object-contain" />
+              </span>
+              <span className="absolute right-5 top-5 flex size-9 items-center justify-center rounded-full border border-white/25 bg-black/20 backdrop-blur-sm transition group-hover:bg-white group-hover:text-black">
                 <ArrowUpRight size={16} />
               </span>
 

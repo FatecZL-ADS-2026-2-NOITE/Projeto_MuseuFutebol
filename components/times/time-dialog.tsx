@@ -5,7 +5,8 @@ import { createPortal } from "react-dom"
 import { FotoAdaptavel } from "@/components/foto-adaptavel"
 import { AnimatePresence, motion } from "framer-motion"
 import { X, ChevronLeft, ChevronRight, MapPin, Calendar, Landmark } from "lucide-react"
-import type { Time } from "@/lib/times-data"
+import Image from "next/image"
+import { escudoDe, type Time } from "@/lib/times-data"
 
 interface Props {
   times: Time[]
@@ -84,6 +85,9 @@ export function TimeDialog({ times, indice, onClose, onChange }: Props) {
               <header className="relative overflow-hidden px-6 pb-8 pt-20 md:px-10" style={{ background: `linear-gradient(150deg, ${t.cores[0]}, ${t.cores[1]})` }}>
                 <span aria-hidden className="pointer-events-none absolute -right-4 top-2 select-none font-display text-[7rem] leading-none text-white/15">
                   {t.sigla}
+                </span>
+                <span className="relative mb-5 flex size-20 items-center justify-center rounded-2xl bg-white p-2 shadow-lg shadow-black/30">
+                  <Image src={escudoDe(t)} alt={`Escudo do ${t.nome}`} width={80} height={80} className="h-full w-full object-contain" />
                 </span>
                 <p className="relative text-xs uppercase tracking-[0.25em] text-white/70">{t.apelido}</p>
                 <h3 key={t.slug} className="relative mt-2 font-display text-5xl md:text-6xl">{t.nome}</h3>
