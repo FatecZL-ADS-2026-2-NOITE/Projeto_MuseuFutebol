@@ -31,17 +31,18 @@ export const etapas = [
   { titulo: "Versionamento e testes", texto: "Guardamos o código no Git e no GitHub, para ter o histórico de cada mudança e para todos do grupo trabalharem na mesma versão, e fomos testando o resultado no navegador." },
 ]
 
-export const tecnologias = [
-  { nome: "TypeScript", uso: "Linguagem principal. É JavaScript com tipos, que ajudam a achar erros antes de rodar." },
-  { nome: "React", uso: "Monta a tela com componentes, pedaços reutilizáveis como um card ou uma seção." },
-  { nome: "Next.js", uso: "Framework em cima do React: servidor de desenvolvimento, páginas, imagens e a montagem final do site." },
-  { nome: "Tailwind CSS", uso: "Estilo do site, escrito por classes direto nos elementos, como cores, espaçamentos e bordas." },
-  { nome: "shadcn/ui", uso: "Componentes prontos e acessíveis, como as janelas que abrem ao clicar nos times." },
-  { nome: "Framer Motion", uso: "Animações da galeria, das janelas e das transições entre conteúdos." },
-  { nome: "Lucide", uso: "Biblioteca dos ícones usados nos botões e nas informações de visita." },
-  { nome: "Git e GitHub", uso: "Histórico das mudanças e cópia online do projeto, compartilhada pelo grupo." },
-  { nome: "VS Code", uso: "Editor em que o código foi escrito e testado." },
-  { nome: "Claude (Anthropic)", uso: "Assistente de IA que nos ajudou a escrever e organizar parte do código, e a pesquisar informações." },
+// slug = nome do logo em simpleicons.org; cor opcional (logos pretos ficam brancos no fundo escuro)
+export const tecnologias: { nome: string; slug: string; cor?: string; uso: string }[] = [
+  { nome: "TypeScript", slug: "typescript", uso: "Linguagem principal. É JavaScript com tipos, que ajudam a achar erros antes de rodar." },
+  { nome: "React", slug: "react", uso: "Monta a tela com componentes, pedaços reutilizáveis como um card ou uma seção." },
+  { nome: "Next.js", slug: "nextdotjs", cor: "white", uso: "Framework em cima do React: servidor de desenvolvimento, páginas, imagens e a montagem final do site." },
+  { nome: "Tailwind CSS", slug: "tailwindcss", uso: "Estilo do site, escrito por classes direto nos elementos, como cores, espaçamentos e bordas." },
+  { nome: "shadcn/ui", slug: "shadcnui", cor: "white", uso: "Componentes prontos e acessíveis, como as janelas que abrem ao clicar nos times." },
+  { nome: "Framer Motion", slug: "framer", cor: "white", uso: "Animações da galeria, das janelas e das transições entre conteúdos." },
+  { nome: "Lucide", slug: "lucide", cor: "white", uso: "Biblioteca dos ícones usados nos botões e nas informações de visita." },
+  { nome: "Git e GitHub", slug: "git", uso: "Histórico das mudanças e cópia online do projeto, compartilhada pelo grupo." },
+  { nome: "VS Code", slug: "visualstudiocode", uso: "Editor em que o código foi escrito e testado." },
+  { nome: "Claude (Anthropic)", slug: "claude", uso: "Assistente de IA que nos ajudou a escrever e organizar parte do código, e a pesquisar informações." },
 ]
 
 export const pastas = [

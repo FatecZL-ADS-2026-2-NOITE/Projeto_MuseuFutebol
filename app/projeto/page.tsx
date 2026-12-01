@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { ArrowLeft } from "lucide-react"
 import { Header } from "@/components/header"
+import { LogoTecnologia } from "@/components/logo-tecnologia"
 import { equipe, etapas, tecnologias, pastas, creditos } from "@/lib/projeto-data"
 
 export const metadata: Metadata = {
@@ -72,7 +73,10 @@ export default function ProjetoPage() {
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {tecnologias.map((t) => (
               <div key={t.nome} className={cartao}>
-                <h3 className="font-medium text-[#f5c400]">{t.nome}</h3>
+                <div className="flex items-center gap-3">
+                  <LogoTecnologia nome={t.nome} slug={t.slug} cor={t.cor} />
+                  <h3 className="font-medium text-[#f5c400]">{t.nome}</h3>
+                </div>
                 <p className="mt-2 text-sm leading-relaxed text-white/70">{t.uso}</p>
               </div>
             ))}
