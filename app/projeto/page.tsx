@@ -77,7 +77,7 @@ export default function ProjetoPage() {
                 className={`${cartao} group flex flex-col items-center text-center transition duration-300 hover:-translate-y-1 hover:scale-[1.04] hover:border-[#f5c400]/50 hover:bg-white/10`}
               >
                 <div className="transition-transform duration-300 group-hover:scale-125">
-                  <LogoTecnologia nome={t.nome} slug={t.slug} cor={t.cor} tamanho="size-16" />
+                  <LogoTecnologia nome={t.nome} slug={t.slug} cor={t.cor} arquivo={t.arquivo} tamanho="size-16" />
                 </div>
                 <h3 className="mt-5 font-medium text-[#f5c400]">{t.nome}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-white/70">{t.uso}</p>

@@ -35,7 +35,7 @@ export const etapas = [
 ]
 
 // slug = nome do logo em simpleicons.org; cor opcional (logos pretos ficam brancos no fundo escuro)
-export const tecnologias: { nome: string; slug: string; cor?: string; uso: string }[] = [
+export const tecnologias: { nome: string; slug: string; cor?: string; arquivo?: string; uso: string }[] = [
   { nome: "TypeScript", slug: "typescript", uso: "Linguagem principal. É JavaScript com tipos, que ajudam a achar erros antes de rodar." },
   { nome: "React", slug: "react", uso: "Monta a tela com componentes, pedaços reutilizáveis como um card ou uma seção." },
   { nome: "Next.js", slug: "nextdotjs", cor: "white", uso: "Framework em cima do React: servidor de desenvolvimento, páginas, imagens e a montagem final do site." },
@@ -44,7 +44,7 @@ export const tecnologias: { nome: string; slug: string; cor?: string; uso: strin
   { nome: "Framer Motion", slug: "framer", cor: "white", uso: "Animações da galeria, das janelas e das transições entre conteúdos." },
   { nome: "Lucide", slug: "lucide", cor: "white", uso: "Biblioteca dos ícones usados nos botões e nas informações de visita." },
   { nome: "Git e GitHub", slug: "git", uso: "Histórico das mudanças e cópia online do projeto, compartilhada pelo grupo." },
-  { nome: "VS Code", slug: "visualstudiocode", uso: "Editor em que o código foi escrito e testado." },
+  { nome: "VS Code", slug: "visualstudiocode", arquivo: "/museu/tecnologias/vscode.png", uso: "Editor em que o código foi escrito e testado." },
   { nome: "Claude (Anthropic)", slug: "claude", uso: "Assistente de IA que nos ajudou a escrever e organizar parte do código, e a pesquisar informações." },
 ]
 
