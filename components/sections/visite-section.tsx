@@ -24,7 +24,7 @@ export function VisiteSection() {
           ))}
         </div>
         <div className="mt-12 flex flex-wrap gap-4">
-          <a href={museu.site} target="_blank" rel="noreferrer" className="rounded-full bg-[#f5c400] px-6 py-3 text-sm font-medium text-black hover:opacity-90">Comprar ingresso</a>
+          <a href={museu.ingressos} target="_blank" rel="noreferrer" className="rounded-full bg-[#f5c400] px-6 py-3 text-sm font-medium text-black hover:opacity-90">Comprar ingresso</a>
           <a href={museu.mapa} target="_blank" rel="noreferrer" className="rounded-full border border-white/40 px-6 py-3 text-sm hover:bg-white/10">Como chegar</a>
         </div>
         <p className="mt-16 text-xs text-white/50">Projeto acadêmico, sem vínculo oficial com o Museu do Futebol. Confirme horários e valores no site oficial.</p>

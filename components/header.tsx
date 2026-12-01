@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { Logo } from "@/components/logo";
+import { museu } from "@/lib/museu-data";
 
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -80,7 +81,7 @@ export function Header() {
         {/* CTA */}
         <div className="hidden items-center gap-6 xl:flex">
           <Link
-            href="https://museudofutebol.org.br/" target="_blank"
+            href={museu.ingressos} target="_blank" rel="noreferrer"
             className={`px-4 py-2 text-sm font-medium transition-all rounded-full ${isScrolled ? "bg-foreground text-background hover:opacity-80" : "bg-white text-black hover:bg-white/90"}`}
           >
             Ingressos
@@ -152,7 +153,7 @@ export function Header() {
               Visite
             </Link>
             <Link
-              href="https://museudofutebol.org.br/" target="_blank"
+              href={museu.ingressos} target="_blank" rel="noreferrer"
               className="mt-4 bg-foreground px-5 py-3 text-center text-sm font-medium text-background rounded-full"
               onClick={() => setIsMenuOpen(false)}
             >

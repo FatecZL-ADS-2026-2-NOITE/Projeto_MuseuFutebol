@@ -11,6 +11,7 @@ export const museu = {
   gratuidade: "Terças-feiras (com ingresso retirado antes) e crianças até 7 anos", // [CONFERIR]
   telefone: "(11) 3664-3848",
   site: "https://museudofutebol.org.br/",
+  ingressos: "https://bileto.sympla.com.br/event/96110/d/430990/s/2779381", // compra de ingressos (Sympla)
   mapa: "https://www.google.com/maps/search/?api=1&query=Museu+do+Futebol+Pacaembu",
 }
 
@@ -73,7 +74,7 @@ export const selecaoTimeline: Marco[] = [
   { ano: "1938", tipo: "marco", titulo: "Leônidas, o Diamante Negro", texto: "Terceiro lugar na França, com Leônidas da Silva como artilheiro do torneio e o futebol brasileiro ganhando o mundo.", image: "/museu/selecao-1938-leonidas.jpg" },
   { ano: "1941–1979", tipo: "feminino", titulo: "Mulheres proibidas de jogar", texto: "Uma lei de 1941 impediu as mulheres de praticar futebol no Brasil. A proibição só terminou em 1979, e a história delas no esporte foi apagada por décadas.", image: "/museu/futebol-feminino.jpg" },
   { ano: "1950", tipo: "marco", titulo: "O Maracanazo", texto: "Em casa, o Brasil perde a decisão para o Uruguai por 2 a 1, no Maracanã. A derrota marca a memória do país e vira ponto de partida para a virada dos anos seguintes.", image: "/museu/selecao-1950-maracana.jpg" },
-  { ano: "1958", tipo: "mundial", estrelas: 1, titulo: "Campeão do mundo pela primeira vez", texto: "Na Suécia, o Brasil vence a anfitriã por 5 a 2 na final. Um garoto de 17 anos, Pelé, se apresenta ao mundo ao lado de Garrincha." },
+  { ano: "1958", tipo: "mundial", estrelas: 1, titulo: "Campeão do mundo pela primeira vez", texto: "Na Suécia, o Brasil vence a anfitriã por 5 a 2 na final. Um garoto de 17 anos, Pelé, se apresenta ao mundo ao lado de Garrincha.", image: "/museu/selecao-1958.jpg" },
   { ano: "1962", tipo: "mundial", estrelas: 2, titulo: "Bicampeão mundial", texto: "No Chile, com Pelé machucado, Garrincha assume o time. O Brasil vence a Tchecoslováquia por 3 a 1 na final.", image: "/museu/selecao-1962-garrincha.jpg" },
   { ano: "1970", tipo: "mundial", estrelas: 3, titulo: "Tricampeão e dono da taça Jules Rimet", texto: "No México, o Brasil vence a Itália por 4 a 1 e fica com a taça definitivamente. O time de 1970 é lembrado como um dos maiores de todos os tempos.", image: "/museu/pele-1970.jpg" },
   { ano: "1994", tipo: "mundial", estrelas: 4, titulo: "Tetracampeão", texto: "Nos Estados Unidos, depois de 24 anos de espera, o Brasil empata em 0 a 0 com a Itália e vence nos pênaltis, na primeira final de Copa decidida assim.", image: "/museu/selecao-1994-romario.jpg" },
