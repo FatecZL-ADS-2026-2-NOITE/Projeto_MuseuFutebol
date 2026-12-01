@@ -5,7 +5,7 @@
 export interface Time {
   slug: string
   nome: string
-  sigla: string // monograma de fundo do card (o escudo vem de public/museu/escudos/<slug>.jpg)
+  sigla: string // monograma de fundo do card (o escudo vem de public/museu/escudos/<slug>.png)
   apelido: string
   cidade: string
   fundacao: string
@@ -21,8 +21,8 @@ export interface Time {
   image?: { src: string; alt: string; pos?: string; legenda?: string }
 }
 
-// Caminho do escudo: public/museu/escudos/<slug>.jpg
-export const escudoDe = (t: Time) => `/museu/escudos/${t.slug}.jpg`
+// Caminho do escudo: public/museu/escudos/<slug>.png
+export const escudoDe = (t: Time) => `/museu/escudos/${t.slug}.png`
 
 export const times: Time[] = [
   {

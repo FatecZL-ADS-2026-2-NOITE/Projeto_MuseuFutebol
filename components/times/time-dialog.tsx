@@ -86,9 +86,7 @@ export function TimeDialog({ times, indice, onClose, onChange }: Props) {
                 <span aria-hidden className="pointer-events-none absolute -right-4 top-2 select-none font-display text-[7rem] leading-none text-white/15">
                   {t.sigla}
                 </span>
-                <span className="relative mb-5 flex size-20 items-center justify-center rounded-2xl bg-white p-2 shadow-lg shadow-black/30">
-                  <Image src={escudoDe(t)} alt={`Escudo do ${t.nome}`} width={80} height={80} className="h-full w-full object-contain" />
-                </span>
+                <Image src={escudoDe(t)} alt={`Escudo do ${t.nome}`} width={112} height={112} className="relative mb-5 h-28 w-auto object-contain drop-shadow-2xl" />
                 <p className="relative text-xs uppercase tracking-[0.25em] text-white/70">{t.apelido}</p>
                 <h3 key={t.slug} className="relative mt-2 font-display text-5xl md:text-6xl">{t.nome}</h3>
                 <ul className="relative mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-white/80">
