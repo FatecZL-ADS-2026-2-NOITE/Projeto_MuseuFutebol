@@ -1,8 +1,10 @@
 /** @type {import('next').NextConfig} */
+const isProd = process.env.NODE_ENV === 'production';
+
 const nextConfig = {
   output: 'export',
-  basePath: '/Projeto_MuseuFutebol',
-  assetPrefix: '/Projeto_MuseuFutebol',
+  basePath: isProd ? '/Projeto_MuseuFutebol' : '',
+  assetPrefix: isProd ? '/Projeto_MuseuFutebol' : '',
   images: {
     unoptimized: true,
   },
