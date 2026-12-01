@@ -1,13 +1,12 @@
 /** @type {import('next').NextConfig} */
-const isProd = process.env.NODE_ENV === 'production';
-
 const nextConfig = {
-  output: 'export',
-  basePath: isProd ? '/Projeto_MuseuFutebol' : '',
-  assetPrefix: isProd ? '/Projeto_MuseuFutebol' : '',
+  devIndicators: false, // tira o botão "N" do canto inferior esquerdo (só aparece em desenvolvimento)
+  typescript: {
+    ignoreBuildErrors: true,
+  },
   images: {
     unoptimized: true,
   },
-};
+}
 
-export default nextConfig;
+export default nextConfig

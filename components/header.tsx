@@ -21,60 +21,66 @@ export function Header() {
 
   return (
     <header 
-      className={`fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-4xl transition-all duration-300 ${isScrolled ? "bg-background/80 backdrop-blur-md rounded-full" : "bg-transparent"}`}
+      className={`fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-5xl transition-all duration-300 ${isScrolled ? "bg-background/80 backdrop-blur-md rounded-full" : "bg-transparent"}`}
       style={{
         boxShadow: isScrolled ? "rgba(14, 63, 126, 0.04) 0px 0px 0px 1px, rgba(42, 51, 69, 0.04) 0px 1px 1px -0.5px, rgba(42, 51, 70, 0.04) 0px 3px 3px -1.5px, rgba(42, 51, 70, 0.04) 0px 6px 6px -3px, rgba(14, 63, 126, 0.04) 0px 12px 12px -6px, rgba(14, 63, 126, 0.04) 0px 24px 24px -12px" : "none"
       }}
     >
       <div className="flex items-center justify-between transition-all duration-300 px-2 pl-5 py-2">
         {/* Logo */}
-        <Link href="#" aria-label="Museu do Futebol, ir para o topo" className={`transition-colors duration-300 ${isScrolled ? "text-foreground" : "text-white"}`}>
+        <Link href="/" aria-label="Museu do Futebol, ir para o topo" className={`transition-colors duration-300 ${isScrolled ? "text-foreground" : "text-white"}`}>
           <Logo className="h-7 w-auto md:h-8" />
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden items-center gap-7 xl:flex">
+        <nav className="hidden items-center gap-6 xl:flex">
           <Link
-            href="#sobre"
+            href="/#sobre"
             className={`text-sm transition-colors ${isScrolled ? "text-muted-foreground hover:text-foreground" : "text-white/70 hover:text-white"}`}
           >
             Sobre
           </Link>
           <Link
-            href="#experiencias"
+            href="/#experiencias"
             className={`text-sm transition-colors ${isScrolled ? "text-muted-foreground hover:text-foreground" : "text-white/70 hover:text-white"}`}
           >
             Experiências
           </Link>
           <Link
-            href="#selecao"
+            href="/#selecao"
             className={`text-sm transition-colors ${isScrolled ? "text-muted-foreground hover:text-foreground" : "text-white/70 hover:text-white"}`}
           >
             Seleção
           </Link>
           <Link
-            href="#times"
+            href="/#times"
             className={`text-sm transition-colors ${isScrolled ? "text-muted-foreground hover:text-foreground" : "text-white/70 hover:text-white"}`}
           >
             Times
           </Link>
           <Link
-            href="#galeria"
+            href="/#galeria"
             className={`text-sm transition-colors ${isScrolled ? "text-muted-foreground hover:text-foreground" : "text-white/70 hover:text-white"}`}
           >
             Galeria
           </Link>
           <Link
-            href="#calendario"
+            href="/#calendario"
             className={`text-sm transition-colors ${isScrolled ? "text-muted-foreground hover:text-foreground" : "text-white/70 hover:text-white"}`}
           >
             Calendário
           </Link>
           <Link
-            href="#visite"
+            href="/#visite"
             className={`text-sm transition-colors ${isScrolled ? "text-muted-foreground hover:text-foreground" : "text-white/70 hover:text-white"}`}
           >
             Visite
+          </Link>
+          <Link
+            href="/projeto"
+            className="text-sm font-medium text-[#f5c400] transition-opacity hover:opacity-80"
+          >
+            O Projeto
           </Link>
         </nav>
 
@@ -104,53 +110,60 @@ export function Header() {
         <div className="border-t border-border bg-background px-6 py-8 xl:hidden rounded-b-2xl">
           <nav className="flex flex-col gap-6">
             <Link
-              href="#sobre"
+              href="/#sobre"
               className="text-lg text-foreground"
               onClick={() => setIsMenuOpen(false)}
             >
               Sobre
             </Link>
             <Link
-              href="#experiencias"
+              href="/#experiencias"
               className="text-lg text-foreground"
               onClick={() => setIsMenuOpen(false)}
             >
               Experiências
             </Link>
             <Link
-              href="#selecao"
+              href="/#selecao"
               className="text-lg text-foreground"
               onClick={() => setIsMenuOpen(false)}
             >
               Seleção
             </Link>
             <Link
-              href="#times"
+              href="/#times"
               className="text-lg text-foreground"
               onClick={() => setIsMenuOpen(false)}
             >
               Times
             </Link>
             <Link
-              href="#galeria"
+              href="/#galeria"
               className="text-lg text-foreground"
               onClick={() => setIsMenuOpen(false)}
             >
               Galeria
             </Link>
             <Link
-              href="#calendario"
+              href="/#calendario"
               className="text-lg text-foreground"
               onClick={() => setIsMenuOpen(false)}
             >
               Calendário
             </Link>
             <Link
-              href="#visite"
+              href="/#visite"
               className="text-lg text-foreground"
               onClick={() => setIsMenuOpen(false)}
             >
               Visite
+            </Link>
+            <Link
+              href="/projeto"
+              className="text-lg text-[#f5c400]"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              O Projeto
             </Link>
             <Link
               href={museu.ingressos} target="_blank" rel="noreferrer"
