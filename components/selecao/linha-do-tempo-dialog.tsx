@@ -1,5 +1,7 @@
 "use client"
 
+
+import { getAssetPath } from "@/lib/asset"
 import { useEffect, useRef, useState } from "react"
 import { createPortal } from "react-dom"
 import { AnimatePresence, motion } from "framer-motion"
@@ -130,7 +132,7 @@ export function LinhaDoTempoDialog({ aberto, onClose }: { aberto: boolean; onClo
                   </span>
                   <article className="flex flex-col items-center gap-6 rounded-2xl border border-white/10 bg-white/5 p-6 text-center sm:flex-row sm:text-left">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src="/museu/escudo/completo.png" alt="Escudo da CBF com cinco estrelas" className="h-48 w-auto drop-shadow-[0_10px_30px_rgba(0,0,0,0.5)]" draggable={false} />
+                    <img src={getAssetPath("/museu/escudo/completo.png")} alt="Escudo da CBF com cinco estrelas" className="h-48 w-auto drop-shadow-[0_10px_30px_rgba(0,0,0,0.5)]" draggable={false} />
                     <div>
                       <p className="text-[0.7rem] font-medium uppercase tracking-[0.2em] text-white/50">Ponto de partida</p>
                       <h4 className="mt-2 font-display text-3xl">O escudo da Seleção</h4>

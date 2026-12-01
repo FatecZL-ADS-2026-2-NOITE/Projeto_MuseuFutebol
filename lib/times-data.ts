@@ -1,3 +1,4 @@
+import { getAssetPath } from "./asset"
 // Principais times do Brasil. Títulos contabilizados até novembro de 2026 (conferir antes de publicar:
 // competições em andamento podem alterar os números). Brasileirão pela contagem da CBF (inclui Taça Brasil e Robertão).
 // Para trocar/adicionar foto de um clube: preencha `image` com um arquivo em public/museu/.
@@ -22,7 +23,7 @@ export interface Time {
 }
 
 // Caminho do escudo: public/museu/escudos/<slug>.png
-export const escudoDe = (t: Time) => `/museu/escudos/${t.slug}.png`
+export const escudoDe = (t: Time) => getAssetPath(`/museu/escudos/${t.slug}.png`)
 
 export const times: Time[] = [
   {

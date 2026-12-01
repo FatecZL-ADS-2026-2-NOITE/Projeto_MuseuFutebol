@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import Image from "next/image"
+import { getAssetPath } from "@/lib/asset"
 import { DoorOpen, Trophy, Users, Globe, Gamepad2, type LucideIcon } from "lucide-react"
 import { experiencias } from "@/lib/museu-data"
 
@@ -30,7 +31,7 @@ export function ExperienciasSection() {
               >
                 {/* Foto cortada com foco no assunto (painel fechado e fotos horizontais) */}
                 <Image
-                  src={e.image}
+                  src={getAssetPath(e.image)}
                   alt={e.titulo}
                   fill
                   sizes="(min-width: 768px) 60vw, 100vw"
@@ -43,10 +44,10 @@ export function ExperienciasSection() {
                     <div
                       aria-hidden
                       className={`absolute inset-0 scale-125 bg-cover bg-center blur-2xl transition-opacity duration-500 ${on ? "opacity-60" : "opacity-0"}`}
-                      style={{ backgroundImage: `url(${e.image})` }}
+                      style={{ backgroundImage: `url(${getAssetPath(e.image)})` }}
                     />
                     <Image
-                      src={e.image}
+                      src={getAssetPath(e.image)}
                       alt=""
                       fill
                       sizes="60vw"

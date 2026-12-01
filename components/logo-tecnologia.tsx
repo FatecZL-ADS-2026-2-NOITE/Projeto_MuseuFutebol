@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
+import { getAssetPath } from "@/lib/asset"
 
 // Mostra o logo de uma tecnologia. Tenta, nesta ordem:
 // 1) o logo online (Simple Icons), 2) um arquivo seu em public/museu/tecnologias/<slug>.svg,
@@ -8,7 +9,7 @@ import { useEffect, useRef, useState } from "react"
 export function LogoTecnologia({ nome, slug, cor, tamanho = "size-10" }: { nome: string; slug: string; cor?: string; tamanho?: string }) {
   const [fonte, setFonte] = useState(0)
   const ref = useRef<HTMLImageElement>(null)
-  const fontes = [`https://cdn.simpleicons.org/${slug}${cor ? `/${cor}` : ""}`, `/museu/tecnologias/${slug}.svg`]
+  const fontes = [`https://cdn.simpleicons.org/${slug}${cor ? `/${cor}` : ""}`, getAssetPath(`/museu/tecnologias/${slug}.svg`)]
 
   // se a imagem falhou antes do React "acordar", o evento onError se perde: conferimos aqui
   useEffect(() => {

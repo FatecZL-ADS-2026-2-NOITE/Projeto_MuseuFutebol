@@ -1,5 +1,7 @@
 "use client"
 
+
+import { getAssetPath } from "@/lib/asset"
 import { useEffect, useRef, useState } from "react"
 import { createPortal } from "react-dom"
 import { motion, AnimatePresence } from "framer-motion"
@@ -113,7 +115,7 @@ export function Lightbox({ fotos, index, open, onClose, onChange }: Props) {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={foto.image}
+              src={getAssetPath(foto.image)}
               alt={foto.titulo}
               className="max-h-[75svh] max-w-full rounded-lg object-contain shadow-2xl"
               draggable={false}

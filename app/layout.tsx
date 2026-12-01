@@ -10,7 +10,6 @@ const logoFont = Orbitron({ subsets: ["latin"], variable: "--font-logo", weight:
 export const metadata: Metadata = {
   title: "Museu do Futebol | Pacaembu, São Paulo",
   description: "Conheça o Museu do Futebol: experiências, galeria de fotos e informações para planejar sua visita.",
-  icons: { icon: "/icon.svg?v=2", apple: "/apple-icon.png?v=2" },
 }
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

@@ -1,3 +1,4 @@
+import { getAssetPath } from "@/lib/asset"
 export async function extractColors(imageUrl: string): Promise<string[]> {
   return new Promise((resolve) => {
     const img = new Image()
@@ -103,7 +104,7 @@ export async function extractColors(imageUrl: string): Promise<string[]> {
       resolve(["#1a1a2e", "#16213e", "#0f3460"])
     }
 
-    img.src = imageUrl
+    img.src = getAssetPath(imageUrl)
   })
 }
 

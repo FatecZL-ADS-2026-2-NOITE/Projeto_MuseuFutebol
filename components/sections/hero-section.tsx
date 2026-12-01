@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { getAssetPath } from "@/lib/asset"
 import { ChevronDown } from "lucide-react";
 import { motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
@@ -63,7 +64,7 @@ export function HeroSection() {
           {/* Foto com zoom ao rolar (a animação de entrada fica na própria imagem) */}
           <div className="absolute inset-0 will-change-transform" style={{ transform: `scale(${zoom})`, transformOrigin: "50% 62%" }}>
             <Image
-              src={heroImagens.principal.src}
+              src={getAssetPath(heroImagens.principal.src)}
               alt={heroImagens.principal.alt}
               fill
               sizes="100vw"

@@ -1,6 +1,7 @@
 "use client"
 
 import { motion } from "framer-motion"
+import { getAssetPath } from "@/lib/asset"
 import { useState } from "react"
 import { Maximize2 } from "lucide-react"
 import type { Foto } from "@/lib/museu-data"
@@ -29,7 +30,7 @@ export function FotoCard({ foto, isActive, dragOffset, index, currentIndex, onSe
         <div className="absolute inset-0 rounded-2xl border border-white/10 bg-white/5" />
         <div className="relative h-[400px] w-[300px] p-3 md:h-[500px] md:w-[500px]">
           <motion.img
-            src={foto.image}
+            src={getAssetPath(foto.image)}
             alt={foto.titulo}
             className="h-full w-full rounded-xl object-cover"
             animate={{ scale: hover && isActive ? 1.05 : 1 }}
