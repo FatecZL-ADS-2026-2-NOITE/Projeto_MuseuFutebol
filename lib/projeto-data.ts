@@ -24,7 +24,9 @@ export const equipe = [
 ]
 
 export const etapas = [
-  { titulo: "Escolha e pesquisa", texto: "Escolhemos o Museu do Futebol, no Estádio do Pacaembu, e pesquisamos endereço, horários, ingressos e exposições. O que veio de notícias, e não do site oficial, ficou marcado para conferência até ser confirmado." },
+  { titulo: "Sorteio e troca", texto: "Nosso grupo foi sorteado com um museu que não nos empolgava tanto. Por isso, trocamos com outro grupo e ficamos com o Museu do Futebol, um tema que combinava mais com a gente." },
+  { titulo: "Visita e entrevistas", texto: "Fomos até o museu, no Estádio do Pacaembu, e visitamos as exposições para entender como é a experiência por dentro. Conversamos com o pessoal do museu e com pessoas que já tinham visitado. Com isso, entendemos o que os visitantes esperam e qual é a necessidade de um site novo para o museu." },
+  { titulo: "Pesquisa das informações", texto: "Pesquisamos endereço, horários, ingressos e exposições. O que veio de notícias, e não do site oficial, ficou marcado para conferência até ser confirmado." },
   { titulo: "Organização do grupo", texto: "Dividimos as tarefas em um quadro Kanban, com colunas como a fazer, fazendo e feito, para todos saberem o andamento. Também mantivemos a documentação do projeto organizada ao longo do trabalho." },
   { titulo: "Componentes interativos", texto: "Adicionamos um slider de painéis que se expandem, para as experiências, e uma galeria de fotos que se arrasta e muda a cor do fundo conforme a imagem. Foi preciso ajustá-los para funcionar no Next.js." },
   { titulo: "Conteúdo próprio", texto: "Criamos as seções da Seleção, com um escudo que ganha estrelas e uma linha do tempo, dos Clubes, com 12 cards e uma janela de detalhes, do Calendário e da visita." },
