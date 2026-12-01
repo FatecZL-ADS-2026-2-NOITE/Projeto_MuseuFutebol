@@ -9,22 +9,23 @@ export const equipe = [
   {
     nome: "João",
     papel: "Seleção Brasileira",
-    feitos: ["Pesquisa e textos da linha do tempo", "Conteúdo das cinco Copas do Mundo", "Escudo que ganha uma estrela por título"],
+    feitos: ["Pesquisa e textos da linha do tempo", "Conteúdo das cinco Copas do Mundo", "Escudo que ganha uma estrela por título", "Organização do quadro Kanban e da divisão de tarefas"],
   },
   {
     nome: "Felipe",
     papel: "Clubes e calendário",
-    feitos: ["Dados e títulos dos 12 times", "Escudos e janela de detalhes de cada clube", "Calendário de eventos e programação"],
+    feitos: ["Dados e títulos dos 12 times", "Escudos e janela de detalhes de cada clube", "Calendário de eventos e programação", "Kanban (acompanhamento das entregas) e documentação do projeto"],
   },
   {
     nome: "Gabriel",
     papel: "Conteúdo e imagens",
-    feitos: ["Pesquisa das informações do museu", "Busca das fotos e dos créditos", "Revisão dos textos e da seção Visite"],
+    feitos: ["Pesquisa das informações do museu", "Busca das fotos e dos créditos", "Revisão dos textos e da seção Visite", "Documentação e organização dos materiais do grupo"],
   },
 ]
 
 export const etapas = [
   { titulo: "Escolha e pesquisa", texto: "Escolhemos o Museu do Futebol, no Estádio do Pacaembu, e pesquisamos endereço, horários, ingressos e exposições. O que veio de notícias, e não do site oficial, ficou marcado para conferência até ser confirmado." },
+  { titulo: "Organização do grupo", texto: "Dividimos as tarefas em um quadro Kanban, com colunas como a fazer, fazendo e feito, para todos saberem o andamento. Também mantivemos a documentação do projeto organizada ao longo do trabalho." },
   { titulo: "Componentes interativos", texto: "Adicionamos um slider de painéis que se expandem, para as experiências, e uma galeria de fotos que se arrasta e muda a cor do fundo conforme a imagem. Foi preciso ajustá-los para funcionar no Next.js." },
   { titulo: "Conteúdo próprio", texto: "Criamos as seções da Seleção, com um escudo que ganha estrelas e uma linha do tempo, dos Clubes, com 12 cards e uma janela de detalhes, do Calendário e da visita." },
   { titulo: "Fotos e escudos", texto: "Reunimos fotos do museu e de acervo com crédito, e tratamos os escudos dos clubes para ficarem com fundo transparente e aparecerem bem em qualquer card." },

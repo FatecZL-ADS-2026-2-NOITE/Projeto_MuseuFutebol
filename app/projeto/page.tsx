@@ -33,7 +33,7 @@ export default function ProjetoPage() {
           <p className="mt-3 text-muted-foreground">Quatro pessoas, cada uma com uma parte do desenvolvimento.</p>
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
             {equipe.map((p) => (
-              <article key={p.nome} className={cartao}>
+              <article key={p.nome} className={`${cartao} transition duration-300 hover:-translate-y-1 hover:border-[#f5c400]/40 hover:bg-white/10`}>
                 <div className="flex items-center gap-4">
                   <span className="flex size-12 items-center justify-center rounded-full bg-[#f5c400] font-display text-xl text-black">{p.nome[0]}</span>
                   <div>
@@ -72,11 +72,14 @@ export default function ProjetoPage() {
           <h2 className={titulo}>O que usamos</h2>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {tecnologias.map((t) => (
-              <div key={t.nome} className={cartao}>
-                <div className="flex items-center gap-3">
-                  <LogoTecnologia nome={t.nome} slug={t.slug} cor={t.cor} />
-                  <h3 className="font-medium text-[#f5c400]">{t.nome}</h3>
+              <div
+                key={t.nome}
+                className={`${cartao} group flex flex-col items-center text-center transition duration-300 hover:-translate-y-1 hover:scale-[1.04] hover:border-[#f5c400]/50 hover:bg-white/10`}
+              >
+                <div className="transition-transform duration-300 group-hover:scale-125">
+                  <LogoTecnologia nome={t.nome} slug={t.slug} cor={t.cor} tamanho="size-16" />
                 </div>
+                <h3 className="mt-5 font-medium text-[#f5c400]">{t.nome}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-white/70">{t.uso}</p>
               </div>
             ))}
